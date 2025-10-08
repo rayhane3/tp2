@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>TP2</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+   
+    <div id="maDiv">Contenu initial</div>
+<button id="monBouton">Cliquez-moi</button>
+<script src="main.js">
+     let div= document.querySelector("madiv");
+     let button=document.querySelector("bouton");
+     div.innertext="nouveau text";
+     button.addEventListener("click",()=>{div.inertext="text change apres un clic";});
+     const p = document.createElement('p');
+     divExistante.appendChild(p);
+     bouton.addEventListener("click", function() { 
+      maDiv.style.backgroundColor = "lightblue";
+      maDiv.style.fontSize = "20px";
+      maDiv.style.color = "white";
+    });
+     
+</script>
+</body>
+</html>
